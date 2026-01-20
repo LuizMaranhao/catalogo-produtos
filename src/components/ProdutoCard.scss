@@ -1,0 +1,11 @@
+.produto-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  background: white;
+  text-align: center;
+
+  h3 { margin: 10px 0; color: #333; }
+  p { font-size: 0.9rem; color: #666; }
+  .preco { font-weight: bold; color: #646cff; }
+}
