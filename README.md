@@ -1,16 +1,28 @@
-# React + Vite
+# 🛒 Catálogo de Produtos Profissional
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este projeto é um catálogo dinâmico desenvolvido em **React** que permite a visualização e o cadastro de produtos em tempo real. O foco principal foi a aplicação de estados, efeitos colaterais e estilização avançada com **SASS**.
 
-Currently, two official plugins are available:
+## 🚀 Tecnologias Utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* **React**: Biblioteca principal para construção da interface.
+* **SASS (.scss)**: Utilizado para uma estilização organizada com aninhamento e variáveis.
+* **Vite**: Ferramenta de build para um desenvolvimento rápido.
+* **Hooks**: `useState` para gestão de dados e `useEffect` para ciclos de vida.
 
-## React Compiler
+## 🛠️ Funcionalidades (Requisitos)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Listagem de Produtos**: Renderização dinâmica utilizando o método `.map()`.
+* **Cadastro de Itens**: Formulário controlado para adicionar novos produtos à lista.
+* **Props**: Comunicação eficiente entre componentes para exibição de dados.
+* **Simulação de API**: Uso de `setTimeout` para simular o carregamento de dados externos.
 
-## Expanding the ESLint configuration
+## 📁 Estrutura do Projeto
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* `src/components/`: Componentes reutilizáveis como o `ProdutoCard`.
+* `src/styles/`: Arquivos **.scss** globais e específicos para componentes.
+
+## 🔧 Como rodar o projeto
+
+1. Clone o repositório:
+   ```bash
+   git clone [https://github.com/LuizMaranhao/catalogo-produtos.git](https://github.com/LuizMaranhao/catalogo-produtos.git)
